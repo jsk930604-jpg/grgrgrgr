@@ -1,6 +1,6 @@
 {
   "market": "KR",
-  "generated_at": "2026-12-23T02:07:30.702380+09:00",
+  "generated_at": "2026-12-24T01:51:41.464035+09:00",
   "stocks": [
     {
       "theme": "ess",
@@ -9,7 +9,7 @@
       "label": "엔캠(348370)",
       "market_type": "KOSDAQ",
       "close": 6710.0,
-      "daily_rsi": 27.571243864486192,
+      "daily_rsi": 27.587506467707485,
       "weekly_rsi": 27.90289737770543,
       "daily_bars": [
         {
@@ -551,10 +551,19 @@
           "close": 6710.0,
           "volume": 0.0,
           "rsi": 27.730538824432088
+        },
+        {
+          "date": "20261223",
+          "open": 6710.0,
+          "high": 6710.0,
+          "low": 6710.0,
+          "close": 6710.0,
+          "volume": 0.0,
+          "rsi": 27.730538824432088
         }
       ],
       "volume_summary": {
-        "avg_volume": 533852.75,
+        "avg_volume": 491927.4,
         "today_volume": 0.0,
         "volume_ratio": 0.0,
         "position": "핵심 매물대 하단",
@@ -572,9 +581,9 @@
       "name": "대동기어",
       "label": "대동기어(008830)",
       "market_type": "KOSDAQ",
-      "close": 2580.0,
-      "daily_rsi": 21.802900618298324,
-      "weekly_rsi": 26.547717218501518,
+      "close": 2720.0,
+      "daily_rsi": 24.30980747501161,
+      "weekly_rsi": 26.979924797904815,
       "daily_bars": [
         {
           "date": "20260928",
@@ -1112,20 +1121,29 @@
           "open": 2835.0,
           "high": 2885.0,
           "low": 2450.0,
-          "close": 2580.0,
+          "close": 2600.0,
           "volume": 1941629.0,
-          "rsi": 21.698346156789228
+          "rsi": 21.80505052481601
+        },
+        {
+          "date": "20261223",
+          "open": 2575.0,
+          "high": 2765.0,
+          "low": 2520.0,
+          "close": 2720.0,
+          "volume": 1395316.0,
+          "rsi": 24.21320874949984
         }
       ],
       "volume_summary": {
-        "avg_volume": 1181934.15,
-        "today_volume": 1941629.0,
-        "volume_ratio": 1.6427556475967804,
+        "avg_volume": 1231919.05,
+        "today_volume": 1395316.0,
+        "volume_ratio": 1.1326361094911228,
         "position": "핵심 매물대 하단",
         "poc_low": 13897.1,
         "poc_high": 14714.75,
         "resistance_price": 6129.424999999999,
-        "resistance_distance_pct": 137.57461240310073,
+        "resistance_distance_pct": 125.34650735294115,
         "support_price": null,
         "support_distance_pct": null
       }
